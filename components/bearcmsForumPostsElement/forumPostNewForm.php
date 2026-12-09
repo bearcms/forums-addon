@@ -16,7 +16,7 @@ $form->constraints->setRequired('fptext');
 
 $form->onSubmit = function ($values) use ($component, $app) {
 
-    if (!$app->rateLimiter->logIP('bearcms-forums-new-form', ['4/m', '40/h'])) {
+    if (!$app->rateLimiter->attemptByIP('bearcms-forums-new-form', ['4/m', '40/h'])) {
         $this->throwError(__('bearcms.forumPosts.tooManyPosts'));
     }
 

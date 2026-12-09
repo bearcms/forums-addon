@@ -27,7 +27,7 @@
         "ivopetkov/form-elements-bearframework-addon": "2.*",
         "ivopetkov/modal-windows-bearframework-addon": "1.*",
         "ivopetkov/html5-dom-document-js-bearframework-addon": "1.*",
-        "ivopetkov/rate-limiter-bearframework-addon": "1.*"
+        "ivopetkov/rate-limiter-bearframework-addon": "2.*"
     },
     "require-dev": {
         "bearcms/addon-tests": "1.*"

@@ -15,7 +15,7 @@ $form->constraints->setRequired('fprtext');
 
 $form->onSubmit = function($values) use ($component, $app, $context) {
 
-    if (!$app->rateLimiter->logIP('bearcms-forums-reply-form', ['4/m', '40/h'])) {
+    if (!$app->rateLimiter->attemptByIP('bearcms-forums-reply-form', ['4/m', '40/h'])) {
         $this->throwError(__('bearcms.forumPosts.tooManyReplies'));
     }
 
